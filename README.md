@@ -14,9 +14,9 @@ All analysis is performed directly in SQL against raw event data using DuckDB, w
 ## Key Findings
 
 - **Funnel drop-off:** Identified the exact stage in the purchase funnel with the highest order abandonment, with percentage drop-off quantified at each step (placed → approved → shipped → delivered)
-- **One-time buyer rate:** The vast majority of customers place only a single order — a critical retention gap representing significant untapped LTV
-- **Delivery impact on satisfaction:** Late deliveries (4–7 days beyond estimate) correlate with a measurable drop in review scores, directly affecting seller ranking and repeat conversion
-- **Category cancellation variance:** Cancellation rates vary by 3–5x across product categories, pointing to fulfilment and expectation-setting issues concentrated in specific verticals
+- **One-time buyer rate:** 96.96% of customers place only a single order — a critical retention gap representing significant untapped LTV
+- **Delivery impact on satisfaction:** Review scores fall from 4.29 for on-time orders to 1.68 for orders 7+ days late, directly affecting seller ranking and repeat conversion
+- **Category cancellation variance:** Cancellation rates are low (0.6% overall, 0.0%-1.3% across top categories), so fulfilment is healthy and the main levers are delivery timing and retention
 - **RFM segmentation:** Customers segmented into Champions, Loyal, New, Potential Loyalists, At Risk, and Lost — with revenue contribution and avg spend quantified per segment
 
 ---
